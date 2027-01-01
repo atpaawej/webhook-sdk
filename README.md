@@ -2,6 +2,10 @@
 
 # @atpaawej/webhook-sdk
 
+[![npm version](https://img.shields.io/npm/v/@atpaawej/webhook-sdk?color=0A0A0B)](https://www.npmjs.com/package/@atpaawej/webhook-sdk)
+[![CI](https://github.com/atpaawej/webhook-sdk/actions/workflows/ci.yml/badge.svg)](https://github.com/atpaawej/webhook-sdk/actions/workflows/ci.yml)
+[![license](https://img.shields.io/github/license/atpaawej/webhook-sdk)](LICENSE)
+
 Zero-dependency, TypeScript-first, Web Standards webhook SDK for verifying, routing, testing, and sending webhooks.
 
 ## Highlights
@@ -17,6 +21,10 @@ Zero-dependency, TypeScript-first, Web Standards webhook SDK for verifying, rout
 
 ```bash
 pnpm add @atpaawej/webhook-sdk
+# or
+npm install @atpaawej/webhook-sdk
+# or
+bun add @atpaawej/webhook-sdk
 ```
 
 Requires Node.js `>= 20` (or any Web Standards runtime such as Cloudflare Workers, Deno, or Bun).
@@ -236,3 +244,14 @@ pnpm check
 ## License
 
 MIT
+
+## Releasing
+
+Pushing a version tag matching `v*` triggers `.github/workflows/release.yml`, which runs `pnpm check`, publishes to npm with provenance, and creates the GitHub Release:
+
+```bash
+npm version patch # or minor / major
+git push origin main --follow-tags
+```
+
+Make sure `NPM_TOKEN` (a granular access token with **Read and write** and **Bypass 2FA** enabled) is set in the repository's GitHub Actions secrets.
