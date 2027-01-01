@@ -1,10 +1,8 @@
-<img src="assets/icon.svg" width="64" height="64" alt="">
+<img src="assets/icon.svg" width="64" height="64" alt="@atpaawej/webhook-sdk logo">
 
 # @atpaawej/webhook-sdk
 
 Zero-dependency, TypeScript-first, Web Standards webhook SDK for verifying, routing, testing, and sending webhooks.
-
-> **Status:** This repository is currently **private** until `v0.1.0` is ready for public release.
 
 ## Highlights
 

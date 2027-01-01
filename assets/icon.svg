@@ -1,4 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#9333ea"/>
-  <text x="32" y="32" dy="0.35em" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="26" font-weight="600" fill="#ffffff">WS</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <title>webhook-sdk</title>
+  <rect width="256" height="256" rx="56" fill="#0A0A0B"/>
+  <g transform="translate(25.6 25.6) scale(0.8)">
+    <path fill="#FFFFFF" d="M36 176 L112 46 H156 L80 176 Z"/>
+    <path fill="#FFFFFF" d="M100 210 L176 80 H220 L144 210 Z"/>
+    <path fill="#FFFFFF" d="M96 114 H160 L144 142 H80 Z"/>
+  </g>
 </svg>

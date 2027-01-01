@@ -2,9 +2,20 @@
   "name": "@atpaawej/webhook-sdk",
   "version": "0.1.0",
   "description": "Zero-dependency, TypeScript-first, Web Standards webhook SDK for verifying, routing, testing, and sending webhooks.",
-  "private": true,
+  "private": false,
   "type": "module",
   "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/atpaawej/webhook-sdk.git"
+  },
+  "homepage": "https://github.com/atpaawej/webhook-sdk#readme",
+  "bugs": {
+    "url": "https://github.com/atpaawej/webhook-sdk/issues"
+  },
   "sideEffects": false,
   "exports": {
     ".": {

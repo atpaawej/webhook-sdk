@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none"><title>webhook-sdk logo</title>
+  
+  <!--
+    Two parallel 60deg slanted signal bars joined by a crisp horizontal bridge.
+    Optically centered in 256x256 with uniform stroke width (44px) and exact
+    1:1 parallel geometry.
+  -->
+  <path fill="#10b981" d="M36 176 L112 46 H156 L80 176 Z"/>
+  <path fill="#10b981" d="M100 210 L176 80 H220 L144 210 Z"/>
+  <path fill="#10b981" d="M96 114 H160 L144 142 H80 Z"/>
+</svg>
