@@ -16,6 +16,30 @@
   "bugs": {
     "url": "https://github.com/atpaawej/webhook-sdk/issues"
   },
+  "keywords": [
+    "webhook",
+    "webhooks",
+    "webhook-sdk",
+    "typescript",
+    "standard-webhooks",
+    "hmac",
+    "webhook-verification",
+    "signature-verification",
+    "zero-dependencies",
+    "web-standards",
+    "stripe",
+    "github",
+    "shopify",
+    "slack",
+    "linear",
+    "express",
+    "fastify",
+    "nextjs",
+    "hono",
+    "cloudflare-workers",
+    "standard-schema",
+    "idempotency"
+  ],
   "sideEffects": false,
   "exports": {
     ".": {
